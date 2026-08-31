@@ -14,7 +14,7 @@ from g4f.client import Client
 HOST = "37.59.98.229"
 PORT = 25565
 BOT_NAME = "A1rbu5"
-PASSWORD = "airbusflysistem365"
+PASSWORD = "pass"
 PROTOCOL_VERSION = 2
 
 # Префикс для сообщений, введённых в терминале (имитация игрока qwerty_2)
